@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "name": "Dhandhathon",
+    "tagline": "The Ultimate Desi Code Fest",
+    "tone": "Vibrant, Energetic, Indian Kitsch, Neo-Brutalist, Tech-Forward",
+    "aesthetic": "Indian Truck Art meets Silicon Valley",
+    "target_audience": "Gen Z Indian Developers and Students"
+  },
+  "typography": {
+    "font_family_headings": "Rozha One, serif",
+    "font_family_body": "Poppins, sans-serif",
+    "font_family_code": "JetBrains Mono, monospace",
+    "heading_scale": {
+      "h1": "text-6xl md:text-8xl font-bold tracking-tighter",
+      "h2": "text-4xl md:text-6xl font-bold",
+      "h3": "text-2xl md:text-4xl font-semibold"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Rozha+One&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Marigold Yellow",
+        "hex": "#FFB700",
+        "tailwind": "bg-[#FFB700]"
+      },
+      "secondary": {
+        "name": "Rani Pink",
+        "hex": "#E10098",
+        "tailwind": "bg-[#E10098]"
+      },
+      "accent": {
+        "name": "Parrot Green",
+        "hex": "#50C878",
+        "tailwind": "bg-[#50C878]"
+      },
+      "dark": {
+        "name": "Ink Blue",
+        "hex": "#1A1A2E",
+        "tailwind": "bg-[#1A1A2E]"
+      },
+      "light": {
+        "name": "Off White",
+        "hex": "#FFFBF0",
+        "tailwind": "bg-[#FFFBF0]"
+      }
+    },
+    "usage": {
+      "background": "bg-[#FFB700] (Hero) or bg-[#FFFBF0] (Content)",
+      "text_primary": "text-[#1A1A2E]",
+      "text_secondary": "text-[#E10098]",
+      "border": "border-black",
+      "interactive": "bg-[#E10098] hover:bg-[#C00080]"
+    }
+  },
+  "visual_enhancers": {
+    "borders": "border-4 border-black",
+    "shadows": "shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]",
+    "radius": "rounded-none md:rounded-lg",
+    "gradients": "None. Use solid blocks of color.",
+    "textures": "Use grain overlays or 'halftone' dots to mimic print quality."
+  },
+  "layout_strategies": {
+    "grid_system": "Bento Grid with thick black dividers.",
+    "spacing": "Generous padding (p-8 to p-12) to allow motifs to breathe.",
+    "containers": "Cards must look like 'Truck Back Panels' with decorative borders."
+  },
+  "components": {
+    "buttons": {
+      "style": "Neo-brutalist 3D buttons",
+      "classes": "px-8 py-4 bg-[#E10098] text-white font-bold text-xl border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:translate-y-[2px] hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all active:translate-y-[6px] active:shadow-none uppercase tracking-widest"
+    },
+    "cards": {
+      "style": "Truck Art Panels",
+      "classes": "bg-[#FFFBF0] border-4 border-black p-6 relative shadow-[8px_8px_0px_0px_rgba(26,26,46,1)] overflow-hidden"
+    },
+    "inputs": {
+      "style": "Brutalist Fields",
+      "classes": "w-full p-4 bg-white border-4 border-black text-lg font-mono focus:ring-0 focus:outline-none focus:bg-[#FFFBF0]"
+    },
+    "badges": {
+      "style": "Sticker Aesthetic",
+      "classes": "inline-block px-4 py-1 bg-[#50C878] text-black border-2 border-black font-bold transform -rotate-2"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_bg_pattern": "https://images.unsplash.com/photo-1572794285728-6a47204c941c",
+      "rickshaw_hero": "https://images.unsplash.com/photo-1677981316525-53d7d56d7a04",
+      "lotus_motif": "https://images.unsplash.com/photo-1753807005653-81c46cdec6d6",
+      "coding_sticker": "https://images.pexels.com/photos/11035396/pexels-photo-11035396.jpeg",
+      "monument": "https://images.unsplash.com/photo-1595867119692-1aab8cbfa730"
+    },
+    "icons": {
+      "library": "Lucide React",
+      "style": "Bold, thick strokes (stroke-width={3})"
+    }
+  },
+  "motion": {
+    "type": "Energetic and Snappy",
+    "recommendations": [
+      "Use 'spring' transitions for buttons.",
+      "Marquee text scrolling infinitely.",
+      "Hover effects should be instant (duration-100).",
+      "Entrance animations: Slide up with bounce."
+    ]
+  },
+  "accessibility": {
+    "contrast": "Ensure text is #1A1A2E on Yellow/White backgrounds.",
+    "focus_states": "Focus rings must be thick black dashed lines.",
+    "reduced_motion": "Disable marquees if prefers-reduced-motion is true."
+  },
+  "universal_guidelines": [
+    "Do not use gradients.",
+    "Do not use rounded-full unless it's a specific 'sticker' element.",
+    "Text must be legible. Use high contrast.",
+    "Avoid 'corporate' looking stock photos. Use the provided quirky images.",
+    "Use 'Horn OK Please' or 'Keep Distance' as playful micro-copy.",
+    "All interactive elements must have `data-testid`."
+  ],
+  "instructions_to_main_agent": "You are building the 'Dhandhathon' platform. Start by setting up the global font (Rozha One) and variables in index.css. Then build the Layout wrapper. Focus on the Hero section first - it needs to be a showstopper with the 'Dhanda' text in Hindi and 'THON' in English. Use the 'Truck Art' aesthetic for the Rewards section (Mithai Box style). Ensure the Login/Register forms look like government forms or old-school ledgers but stylized."
+}
